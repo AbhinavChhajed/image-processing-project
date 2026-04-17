@@ -1,0 +1,8 @@
+# .gitignore
+
+*.jpeg
+*.jpg
+*.png
+/X-ray
+/dl_env
+/input_images
